@@ -1,18 +1,33 @@
-# mihoo
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img alt="mihoo. — Full-stack developer" src="./assets/banner-light.svg" width="100%">
+  </picture>
+</p>
 
-Java 后端。习惯把用到的服务自己搭一遍。
+Hi, I'm **mihoo** — a full-stack developer. I build web interfaces, small tools, and self-hosted services.  
+全栈开发，平时写界面和小工具，习惯把用到的服务自己搭一遍。
 
-### 在做
+---
 
-- **[AlgoRhythm-Back](https://github.com/mihoojj/AlgoRhythm-Back)** — 个性化推荐 + RAG 检索增强（Java）
-- **[mihme](https://github.com/mihoojj/mihme)** — 个人站点（HTML / JS）
-- **[vps-proxy-setup](https://github.com/mihoojj/vps-proxy-setup)** — sing-box + VLESS Reality 一键部署
-- **[dsh-prompt-spark](https://github.com/mihoojj/dsh-prompt-spark)** — DeepSeek Harness 输入框增强
+### Lately
 
-### 平时
+- Tinkering with web UI, interactions, and small tools I actually use.
+- Writing plugins, agent skills, and self-hosted setups on Linux.
 
-Java / 网络 / SQL / Redis 的笔记，和每天一两道算法练习。
+---
 
-### 联系
+### Links
 
-提 issue 就行。
+[X (`@mihooco0t`)](https://x.com/mihooco0t) &nbsp;·&nbsp; [Email](mailto:mihooj23@gmail.com)
+
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg">
+    <img alt="mihoojj — 2026 GMT+8" src="./assets/footer-light.svg" width="100%">
+  </picture>
+</p>
