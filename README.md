@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <sub>全栈开发者 · GMT+8 · 正在做 <a href="https://github.com/mihoojj/dsh-prompt-spark"><b>dsh-prompt-spark</b></a> —— DeepSeek Harness 输入框增强</sub>
+  <sub>全栈开发者 · GMT+8 </sub>
 </p>
 
 <p align="center">
