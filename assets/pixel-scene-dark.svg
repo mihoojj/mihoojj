@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" fill="none" shape-rendering="crispEdges" role="img" aria-label="mihoo — Pixel Desk Scene (dark)">
   <title>mihoo — Pixel Desk (dark)</title>
+  <desc>Pixel-art night desk: a sleeping cat by a moonlit window, a glowing monitor, a steaming mug, and an RPG-style status card reading MIHOO · LV.26 · FULL-STACK · NOW: DSH-PROMPT-SPARK.</desc>
   <style>
     .px-mono { font-family: "SF Mono", "Courier New", ui-monospace, Menlo, Consolas, monospace; shape-rendering: auto; }
   </style>
@@ -164,9 +165,10 @@
   <line x1="836" y1="254" x2="1136" y2="254" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
 
   <!-- Gear & Status -->
-  <text x="836" y="286" class="px-mono" font-size="11.5" font-weight="600" fill="#94A3B8">EQUIP : TS · React · Java · Linux</text>
-  <text x="836" y="320" class="px-mono" font-size="12" font-weight="700" fill="#6EE7B7">
+  <text x="836" y="280" class="px-mono" font-size="11.5" font-weight="600" fill="#94A3B8">EQUIP : TS · REACT · JAVA · LINUX</text>
+  <text x="836" y="304" class="px-mono" font-size="11.5" font-weight="700" fill="#FBBF24">NOW   : DSH-PROMPT-SPARK<animate attributeName="opacity" values="1;0.55;1" dur="2.4s" repeatCount="indefinite"/></text>
+  <text x="836" y="330" class="px-mono" font-size="12" font-weight="700" fill="#6EE7B7">
     <tspan fill="#FBBF24">►</tspan> READY
   </text>
-  <text x="1136" y="320" text-anchor="end" class="px-mono" font-size="10.5" fill="#64748B">NIGHT · GMT+8</text>
+  <text x="1136" y="330" text-anchor="end" class="px-mono" font-size="10.5" fill="#94A3B8">NIGHT · GMT+8</text>
 </svg>
