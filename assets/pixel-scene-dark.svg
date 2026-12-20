@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" fill="none" shape-rendering="crispEdges" role="img" aria-label="mihoo — Pixel Desk Scene (dark)">
+  <title>mihoo — Pixel Desk (dark)</title>
+  <style>
+    .px-mono { font-family: "SF Mono", "Courier New", ui-monospace, Menlo, Consolas, monospace; shape-rendering: auto; }
+  </style>
+
+  <!-- Room Wall & Subtle Stripes -->
+  <rect x="0" y="0" width="768" height="280" fill="#191E38" />
+  <rect x="32" y="0" width="16" height="280" fill="#1E2442" />
+  <rect x="392" y="0" width="16" height="280" fill="#1E2442" />
+  <rect x="696" y="0" width="16" height="280" fill="#1E2442" />
+  <rect x="0" y="272" width="768" height="8" fill="#12162B" />
+
+  <!-- WINDOW (cols 7..45, rows 4..26) -->
+  <rect x="56" y="32" width="304" height="176" fill="#2D3559" />
+  
+      <rect x="64" y="40" width="288" height="160" fill="#0A0E21" />
+      <rect x="64" y="136" width="288" height="64" fill="#101633" />
+      <!-- Crescent Moon -->
+      <rect x="296" y="56" width="24" height="24" fill="#FFE680" />
+      <rect x="304" y="56" width="16" height="16" fill="#0A0E21" />
+      <rect x="88" y="64" width="8" height="8" fill="#FFF3B0"><animate attributeName="opacity" values="1;0.2;1" dur="2.1s" repeatCount="indefinite"/></rect><rect x="144" y="88" width="8" height="8" fill="#A5F3FC"><animate attributeName="opacity" values="1;0.2;1" dur="3.2s" repeatCount="indefinite"/></rect><rect x="208" y="56" width="8" height="8" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></rect><rect x="272" y="80" width="8" height="8" fill="#FDE68A"><animate attributeName="opacity" values="1;0.2;1" dur="1.9s" repeatCount="indefinite"/></rect><rect x="320" y="64" width="8" height="8" fill="#C4B5FD"><animate attributeName="opacity" values="1;0.2;1" dur="2.9s" repeatCount="indefinite"/></rect><rect x="112" y="128" width="8" height="8" fill="#93C5FD"><animate attributeName="opacity" values="1;0.2;1" dur="3.5s" repeatCount="indefinite"/></rect><rect x="240" y="112" width="8" height="8" fill="#FFFFFF"><animate attributeName="opacity" values="1;0.2;1" dur="2.4s" repeatCount="indefinite"/></rect><rect x="176" y="128" width="8" height="8" fill="#FDE68A"><animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></rect>
+      <!-- Distant Midnight Skyline -->
+      <rect x="64" y="160" width="48" height="40" fill="#0D1226" /> <rect x="120" y="144" width="56" height="56" fill="#0B1022" />
+      <rect x="184" y="168" width="40" height="32" fill="#111730" /> <rect x="232" y="136" width="64" height="64" fill="#0A0F20" />
+      <rect x="304" y="152" width="48" height="48" fill="#0E142B" />
+      <!-- Warm apartment windows -->
+      <rect x="80" y="168" width="8" height="8" fill="#FBBF24" /> <rect x="136" y="160" width="8" height="8" fill="#FDE68A" /> <rect x="152" y="176" width="8" height="8" fill="#38BDF8" />
+      <rect x="248" y="152" width="8" height="8" fill="#FBBF24" /> <rect x="272" y="168" width="8" height="8" fill="#FDE68A" /> <rect x="320" y="168" width="8" height="8" fill="#F472B6" />
+    
+  <!-- Window mullions & sill -->
+  <rect x="200" y="40" width="16" height="160" fill="#2D3559" />
+  <rect x="64" y="120" width="288" height="8" fill="#2D3559" />
+  <rect x="48" y="208" width="320" height="16" fill="#3F4975" />
+
+  <!-- FLOATING WALL SHELF WITH PIXEL BOOKS & MINI FRAME (cols 54..84, rows 5..11) -->
+  <rect x="432" y="80" width="240" height="8" fill="#6B442A" />
+  <rect x="432" y="88" width="240" height="8" fill="#4A2E1C" />
+  <!-- Pixel books on shelf -->
+  <rect x="448" y="48" width="16" height="32" fill="#EF4444" />
+  <rect x="464" y="56" width="16" height="24" fill="#3B82F6" />
+  <rect x="480" y="48" width="16" height="32" fill="#F59E0B" />
+  <rect x="496" y="56" width="16" height="24" fill="#10B981" />
+  <rect x="520" y="64" width="32" height="16" fill="#8B5CF6" />
+  <!-- Tiny pixel framed portrait on shelf -->
+  <rect x="584" y="40" width="48" height="40" fill="#334155" />
+  <rect x="592" y="48" width="32" height="24" fill="#1E293B" />
+  <rect x="600" y="56" width="16" height="8" fill="#F59E0B" />
+  <!-- Tiny pixel star trophy -->
+  <rect x="648" y="64" width="16" height="16" fill="#FBBF24" />
+
+  <!-- Lighting Cone (Lamp at night / Sunbeam at day) -->
+  <polygon points="404,144 296,280 516,280" fill="#FFD166" fill-opacity="0.11"/>
+
+  <!-- WOODEN DESK (rows 35..50) -->
+  <rect x="0" y="280" width="768" height="16" fill="#6B442A" />
+  <rect x="0" y="280" width="768" height="8" fill="#87593A" />
+  <rect x="0" y="296" width="768" height="16" fill="#4A2E1C" />
+  <rect x="0" y="312" width="768" height="88" fill="#2E1C11" />
+  <!-- Desk Mat under keyboard & mouse -->
+  <rect x="456" y="288" width="240" height="24" fill="#1F2640" />
+
+  <!-- DESK LAMP (cols 48..54, rows 15..35) -->
+  <rect x="392" y="264" width="48" height="16" fill="#CBD5E1" />
+  <rect x="408" y="160" width="16" height="104" fill="#94A3B8" />
+  <rect x="384" y="128" width="56" height="32" fill="#F59E0B" />
+  <rect x="392" y="120" width="40" height="8" fill="#FBBF24" />
+  <rect x="392" y="160" width="40" height="8" fill="#FFF3B0" />
+
+  <!-- PIXEL MONITOR WITH ANIMATED CODE (cols 58..85, rows 15..35) -->
+  <rect x="544" y="264" width="64" height="16" fill="#475569" />
+  <rect x="560" y="240" width="32" height="24" fill="#334155" />
+  <rect x="464" y="120" width="216" height="128" fill="#2A324B" />
+  <rect x="472" y="128" width="200" height="112" fill="#0B1020" />
+  <!-- Code editor sidebar -->
+  <rect x="472" y="128" width="32" height="112" fill="#131B33" />
+  <rect x="480" y="144" width="16" height="8" fill="#475569" />
+  <rect x="480" y="160" width="16" height="8" fill="#38BDF8" />
+  <rect x="480" y="176" width="16" height="8" fill="#475569" />
+  <rect x="480" y="192" width="16" height="8" fill="#475569" />
+  <!-- Syntax colored pixel code lines -->
+  <rect x="520" y="144" width="48" height="8" fill="#F472B6" /> <rect x="576" y="144" width="64" height="8" fill="#38BDF8" />
+  <rect x="528" y="160" width="32" height="8" fill="#FBBF24" /> <rect x="568" y="160" width="80" height="8" fill="#6EE7B7" />
+  <rect x="528" y="176" width="72" height="8" fill="#A78BFA" /> <rect x="608" y="176" width="40" height="8" fill="#E2E8F0" />
+  <rect x="520" y="192" width="40" height="8" fill="#38BDF8" /> <rect x="568" y="192" width="56" height="8" fill="#6EE7B7" />
+  <rect x="528" y="208" width="64" height="8" fill="#FBBF24" />
+  <!-- Blinking pixel cursor -->
+  <rect x="600" y="208" width="8" height="8" fill="#FFFFFF">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Power LED -->
+  <rect x="656" y="240" width="8" height="8" fill="#34D399" />
+
+  <!-- PIXEL KEYBOARD & MOUSE -->
+  <rect x="480" y="288" width="160" height="16" fill="#475569" />
+  <rect x="488" y="288" width="144" height="8" fill="#94A3B8" />
+  <rect x="656" y="288" width="24" height="16" fill="#64748B" />
+  <rect x="664" y="288" width="8" height="8" fill="#CBD5E1" />
+
+  <!-- STEAMING PIXEL COFFEE MUG (cols 39..45, rows 29..35) -->
+  <rect x="312" y="240" width="40" height="40" fill="#FFFFFF" />
+  <rect x="352" y="248" width="8" height="24" fill="#CBD5E1" />
+  <rect x="320" y="240" width="24" height="8" fill="#78350F" />
+  <g>
+    <rect x="320" y="216" width="8" height="16" fill="#E2E8F0" opacity="0.72"/>
+    <rect x="336" y="208" width="8" height="16" fill="#E2E8F0" opacity="0.58"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0; 0 -10; 0 0" dur="3.2s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- PIXEL CAT (Asleep at night / Awake in daytime) -->
+  
+    <!-- Sleeping Orange Pixel Cat -->
+    <rect x="112" y="248" width="80" height="32" fill="#F59E0B" />
+    <rect x="120" y="240" width="64" height="8" fill="#FBBF24" />
+    <rect x="168" y="232" width="32" height="32" fill="#F59E0B" />
+    <rect x="168" y="224" width="8" height="8" fill="#F59E0B" /> <rect x="192" y="224" width="8" height="8" fill="#F59E0B" />
+    <rect x="176" y="248" width="8" height="8" fill="#15192E" /> <rect x="192" y="248" width="8" height="8" fill="#15192E" />
+    <g>
+      <rect x="88" y="256" width="24" height="8" fill="#D97706" />
+      <rect x="80" y="248" width="16" height="8" fill="#D97706" />
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -4; 0 0" dur="2.6s" repeatCount="indefinite"/>
+    </g>
+    <text x="216" y="216" class="px-mono" font-size="13" font-weight="700" fill="#93C5FD">z<animate attributeName="opacity" values="0.2;1;0.2" dur="2.8s" repeatCount="indefinite"/></text>
+    <text x="230" y="200" class="px-mono" font-size="16" font-weight="700" fill="#BFDBFE">Z<animate attributeName="opacity" values="1;0.2;1" dur="2.8s" repeatCount="indefinite"/></text>
+  
+
+  <!-- POTTED PIXEL SUCCULENT (cols 88..94, rows 27..35) -->
+  <rect x="712" y="256" width="32" height="24" fill="#C2410C" />
+  <rect x="704" y="248" width="48" height="8" fill="#EA580C" />
+  <rect x="720" y="224" width="16" height="24" fill="#10B981" />
+  <rect x="704" y="232" width="16" height="16" fill="#34D399" />
+  <rect x="736" y="216" width="16" height="24" fill="#059669" />
+
+  <!-- RIGHT PANEL: 8-BIT RPG STATUS CARD (cols 96..150) -->
+  <rect x="768" y="0" width="432" height="400" fill="#101426" />
+  <rect x="768" y="0" width="8" height="400" fill="#334155" />
+  <!-- Pixel double-bevel frame -->
+  <rect x="792" y="24" width="384" height="352" fill="#4CC9F0" />
+  <rect x="800" y="32" width="368" height="336" fill="#161B33" />
+  <rect x="808" y="40" width="352" height="320" fill="#232B4D" />
+  <rect x="816" y="48" width="336" height="304" fill="#14192F" />
+
+  <!-- Character Header -->
+  <text x="836" y="88" class="px-mono" font-size="30" font-weight="800" letter-spacing="2" fill="#FFF3B0">MIHOO</text>
+  <rect x="992" y="66" width="74" height="24" fill="#4CC9F0"/>
+  <text x="1029" y="83" text-anchor="middle" class="px-mono" font-size="12" font-weight="800" fill="#101426">LV.26</text>
+
+  <text x="836" y="118" class="px-mono" font-size="13" font-weight="700" fill="#6EE7B7">CLASS : FULL-STACK</text>
+  <line x1="836" y1="134" x2="1136" y2="134" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Stat Bars (Integer Grid Aligned) -->
+  <text x="836" y="166" class="px-mono" font-size="12" font-weight="700" fill="#F87171">WEB</text>
+  <rect x="880" y="152" width="232" height="16" fill="#242B47" />
+  <rect x="880" y="152" width="208" height="16" fill="#F87171" />
+
+  <text x="836" y="198" class="px-mono" font-size="12" font-weight="700" fill="#38BDF8">API</text>
+  <rect x="880" y="184" width="232" height="16" fill="#242B47" />
+  <rect x="880" y="184" width="192" height="16" fill="#38BDF8" />
+
+  <text x="836" y="230" class="px-mono" font-size="12" font-weight="700" fill="#FBBF24">OPS</text>
+  <rect x="880" y="216" width="232" height="16" fill="#242B47" />
+  <rect x="880" y="216" width="184" height="16" fill="#FBBF24" />
+
+  <line x1="836" y1="254" x2="1136" y2="254" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
+
+  <!-- Gear & Links -->
+  <text x="836" y="282" class="px-mono" font-size="11.5" font-weight="600" fill="#94A3B8">EQUIP: TS · React · Java · Linux</text>
+  <text x="836" y="310" class="px-mono" font-size="12.5" font-weight="700" fill="#F8FAFC">
+    <tspan fill="#FBBF24">►</tspan> x.com/mihooco0t
+  </text>
+  <text x="836" y="334" class="px-mono" font-size="11.5" font-weight="600" fill="#94A3B8">
+    <tspan fill="#FBBF24">►</tspan> mihooj23@gmail.com
+  </text>
+  <text x="1136" y="334" text-anchor="end" class="px-mono" font-size="10.5" fill="#64748B">NIGHT · GMT+8</text>
+</svg>

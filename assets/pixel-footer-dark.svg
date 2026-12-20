@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 54" width="1200" height="54" fill="none" shape-rendering="crispEdges" role="img" aria-label="mihoojj — 2026 GMT+8">
+  <style>.px-mono { font-family: "SF Mono", "Courier New", ui-monospace, Menlo, Consolas, monospace; shape-rendering: auto; }</style>
+  <rect x="0" y="0" width="1200" height="54" fill="#101426"/>
+  <rect x="0" y="0" width="1200" height="2" fill="#232B4D"/>
+  <rect x="0" y="52" width="1200" height="2" fill="#232B4D"/>
+  <rect x="0" y="0" width="2" height="54" fill="#232B4D"/>
+  <rect x="1198" y="0" width="2" height="54" fill="#232B4D"/>
+
+  <!-- Tiny pixel heart on left -->
+  <g transform="translate(26, 20)">
+    <rect x="2" y="0" width="4" height="2" fill="#F43F5E"/>
+    <rect x="8" y="0" width="4" height="2" fill="#F43F5E"/>
+    <rect x="0" y="2" width="14" height="4" fill="#F43F5E"/>
+    <rect x="2" y="6" width="10" height="2" fill="#F43F5E"/>
+    <rect x="4" y="8" width="6" height="2" fill="#F43F5E"/>
+    <rect x="6" y="10" width="2" height="2" fill="#F43F5E"/>
+  </g>
+  <text x="52" y="31" class="px-mono" font-size="12" font-weight="700" fill="#FFF3B0">MIHOOJJ</text>
+  <text x="122" y="31" class="px-mono" font-size="11.5" fill="#94A3B8">· 习惯把用到的服务自己搭一遍</text>
+
+  <text x="1172" y="31" text-anchor="end" class="px-mono" font-size="11.5" font-weight="700" fill="#94A3B8">
+    <tspan fill="#FBBF24">★</tspan> 2026 · GMT+8
+  </text>
+</svg>
