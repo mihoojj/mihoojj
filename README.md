@@ -2,12 +2,12 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-scene-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-scene-light.svg">
-    <img alt="mihoo — 像素书桌：窗边睡觉的猫、亮着的显示器和一张 RPG 状态卡（MIHOO · LV.26 · FULL-STACK · NOW: DSH-PROMPT-SPARK）" src="./assets/pixel-scene-dark.svg" width="100%">
+    <img alt="mihoo — 像素书桌：窗边睡觉的猫、亮着的显示器和一张 RPG 状态卡（MIHOO · LV.22 · FULL-STACK）" src="./assets/pixel-scene-dark.svg" width="100%">
   </picture>
 </div>
 
 <p align="center">
-  <sub>全栈开发者 · GMT+8 </sub>
+  <sub>全栈 · GMT+8 </sub>
 </p>
 
 <p align="center">
