@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <sub>全栈 · GMT+8 </sub>
+  <sub>22 岁 · 全栈 · GMT+8</sub>
 </p>
 
 <p align="center">
@@ -22,6 +22,6 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/pixel-footer-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/pixel-footer-light.svg">
-    <img alt="mihoojj — 2026 GMT+8" src="./assets/pixel-footer-dark.svg" width="100%">
+    <img alt="mihoo — 2026 · GMT+8" src="./assets/pixel-footer-dark.svg" width="100%">
   </picture>
 </div>

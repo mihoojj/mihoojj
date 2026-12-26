@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" fill="none" shape-rendering="crispEdges" role="img" aria-label="mihoo — Pixel Desk Scene (dark)">
   <title>mihoo — Pixel Desk (dark)</title>
-  <desc>Pixel-art night desk: a sleeping cat by a moonlit window, a glowing monitor, a steaming mug, and an RPG-style status card reading MIHOO · LV.26 · FULL-STACK · NOW: DSH-PROMPT-SPARK.</desc>
+  <desc>Pixel-art night desk: a sleeping cat by a moonlit window, a glowing monitor, a steaming mug, and an RPG-style status card reading MIHOO · LV.22 · FULL-STACK.</desc>
   <style>
     .px-mono { font-family: "SF Mono", "Courier New", ui-monospace, Menlo, Consolas, monospace; shape-rendering: auto; }
   </style>
@@ -144,7 +144,7 @@
   <!-- Character Header -->
   <text x="836" y="88" class="px-mono" font-size="30" font-weight="800" letter-spacing="2" fill="#FFF3B0">MIHOO</text>
   <rect x="992" y="66" width="74" height="24" fill="#4CC9F0"/>
-  <text x="1029" y="83" text-anchor="middle" class="px-mono" font-size="12" font-weight="800" fill="#101426">LV.26</text>
+  <text x="1029" y="83" text-anchor="middle" class="px-mono" font-size="12" font-weight="800" fill="#101426">LV.22</text>
 
   <text x="836" y="118" class="px-mono" font-size="13" font-weight="700" fill="#6EE7B7">CLASS : FULL-STACK</text>
   <line x1="836" y1="134" x2="1136" y2="134" stroke="#334155" stroke-width="2" stroke-dasharray="6 4"/>
@@ -166,7 +166,6 @@
 
   <!-- Gear & Status -->
   <text x="836" y="280" class="px-mono" font-size="11.5" font-weight="600" fill="#94A3B8">EQUIP : TS · REACT · JAVA · LINUX</text>
-  <text x="836" y="304" class="px-mono" font-size="11.5" font-weight="700" fill="#FBBF24">NOW   : DSH-PROMPT-SPARK<animate attributeName="opacity" values="1;0.55;1" dur="2.4s" repeatCount="indefinite"/></text>
   <text x="836" y="330" class="px-mono" font-size="12" font-weight="700" fill="#6EE7B7">
     <tspan fill="#FBBF24">►</tspan> READY
   </text>
