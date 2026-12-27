@@ -7,7 +7,7 @@
 </div>
 
 <p align="center">
-  <sub>22 · 全栈 · GMT+8</sub>
+  <sub>全栈 · GMT+8</sub>
 </p>
 
 <p align="center">
